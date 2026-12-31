@@ -128,33 +128,18 @@
                     </div>
 
                     <p class="marathi-lead">
-                        Product Designer, owning the experience end to end across two core user paths &mdash; cooking
-                        and ordering &mdash; for two personas: the Busy Health-Conscious Professional and the
-                        Aspiring Home Cook.
+                        Mah'eats is a solo project, so I owned it end to end: product concept, information architecture, brand identity, UX and UI design, and
+                        building and shipping the live web app. [Add one line here on how you built it — for example, the framework you used and whether you paired with AI tools.]
+                    </p>    
+                    <p class="marathi-lead">
+                        That ownership shaped every decision. I defined the core loop — discover → plan → shop → cook → track — designed the onboarding and empty states that teach
+                        it, created the visual system, and made the privacy choices: Mah'eats works without sign-up, using an anonymous guest identity, with meal plans and grocery lists
+                        stored on the user's device and no cookies. Designing the product and building it meant every screen had to survive contact with real data, real
+                        loading states, and real limits — including an AI daily quota.
                     </p>
+                    
 
-                    <div class="cs-table" style="margin-top: 8px;">
-                        <div class="cs-table-row">
-                            <p class="cs-table-label">Product &amp; IA</p>
-                            <p class="cs-table-value">Defined the two-section model (Order vs. Recipes) as separate, dedicated spaces rather than a forced cook/order toggle.</p>
-                        </div>
-                        <div class="cs-table-row">
-                            <p class="cs-table-label">Onboarding</p>
-                            <p class="cs-table-value">Designed a first-run flow (welcome screen, three preference questions, a &ldquo;Swipe to saut&eacute;&rdquo; slide-to-confirm interaction with a branded veggie-icon animation) not in the original scope, added to properly introduce the brand.</p>
-                        </div>
-                        <div class="cs-table-row">
-                            <p class="cs-table-label">Core flows</p>
-                            <p class="cs-table-value">Designed the full order flow (browse &rarr; detail &rarr; cart &rarr; address &rarr; payment &rarr; confirmation) and the recipe flow (browse by cuisine or by ingredients on hand &rarr; step-by-step cooking with checkable steps).</p>
-                        </div>
-                        <div class="cs-table-row">
-                            <p class="cs-table-label">Visual identity</p>
-                            <p class="cs-table-value">Shaped the brand direction: warm, appetite-appealing, indulgent-looking but backed by clean ingredients, deliberately distinct from typical &ldquo;green = healthy&rdquo; apps; introduced a hand-drawn line-art vegetable icon system used throughout instead of generic icon libraries.</p>
-                        </div>
-                        <div class="cs-table-row">
-                            <p class="cs-table-label">Navigation model</p>
-                            <p class="cs-table-value">Restructured the original 3-tab plan (Order/Recipes/History) into a 4-tab dashboard-style structure (Home/Order/Recipes/Profile) after discovering History worked better as a secondary destination, not a primary one.</p>
-                        </div>
-                    </div>
+                  
                 </section>
 
                 <!-- 03 — Key Design Decisions -->
@@ -170,47 +155,40 @@
                         <div class="marathi-decision">
                             <span class="marathi-decision-num">1</span>
                             <div class="marathi-decision-content">
-                                <strong>Two separate sections, not one cook-or-order toggle</strong>
-                                <p>Order and Recipes each got their own dedicated space rather than being merged into
-                                a single flow, so users don&rsquo;t have to context-switch out of one mode to access
-                                the other.</p>
+                            
+                                <p>Two entry points, not one feed. “What I have” and “what I crave” are different 
+                                    mental modes, so Home is a launcher, not an endless scroll. This keeps the first decision small
+                                    and personal.</p>
                             </div>
                         </div>
                         <div class="marathi-decision">
                             <span class="marathi-decision-num">2</span>
                             <div class="marathi-decision-content">
-                                <strong>Home redesigned as a dashboard, not a two-tab landing screen</strong>
-                                <p>The original plan had users land on a choice between two tabs. What shipped
-                                instead: three quick-access tiles (Recipes by Cuisine, Recipes by Ingredients, Order)
-                                plus a progress widget and a recently-viewed strip, giving Ingredients-based search
-                                equal visual weight instead of burying it a level deeper inside Recipes.</p>
+                                <p>Guest-first, privacy by design. Healthy-eating products often demand an account before giving value. Mah'eats asks for nothing: you enter as “Ghost,” your plan and grocery list stay on your device, and cooked recipes are stored against an anonymous ID. The trade-off is no cross-device sync — a deliberate choice for a product built on trust and low friction.</p>
                             </div>
                         </div>
                         <div class="marathi-decision">
                             <span class="marathi-decision-num">3</span>
                             <div class="marathi-decision-content">
-                                <strong>A curated, not algorithmic, restaurant model</strong>
-                                <p>10 restaurants hand-picked by Mah&rsquo;eats creators, each with a short &ldquo;why
-                                we picked this&rdquo; note and health credential tags, reinforcing trust over infinite
-                                choice; the cart is intentionally restricted to one restaurant at a time.</p>
+                                <p>Cook-along method steps. Each instruction is tappable and strikes through with a check as you complete it. In a real kitchen, with messy hands and a pan on the stove, knowing exactly where you are in a recipe matters more than beautiful long-form text.</p>
                             </div>
                         </div>
                         <div class="marathi-decision">
                             <span class="marathi-decision-num">4</span>
                             <div class="marathi-decision-content">
-                                <strong>Warm brand system over clinical &ldquo;healthy&rdquo; visual language</strong>
-                                <p>Bubblegum pink, deep maroon, and muted gold replace the green-and-white palette
-                                most competitors default to, paired with a custom hand-drawn veggie icon set to keep
-                                the feel hand-picked rather than templated.</p>
+                                <p>Planning without extra navigation. A quick-add button on every recipe card and sticky “Add to Plan” / “Mark as Cooked” actions on the recipe page mean the plan is always one tap away — because a plan that takes effort to build doesn't get built.</p>
                             </div>
                         </div>
                         <div class="marathi-decision">
                             <span class="marathi-decision-num">5</span>
                             <div class="marathi-decision-content">
-                                <strong>Ingredient-based recipe matching tuned for real pantries</strong>
-                                <p>Rather than requiring an exact ingredient match, recipes are scored and surfaced by
-                                how few ingredients are missing (0&ndash;2), so users get useful results even when
-                                they don&rsquo;t have everything on hand.</p>
+                                <p>Graceful AI limits. AI recipe generation runs on a daily quota, so I designed for the limit instead of pretending it doesn't exist. When it's reached, the app says so in plain, friendly language — “AI is taking a break” — and points you to browse by cuisine instead. Honest states keep trust better than silent failures.</p>
+                            </div>
+                        </div>
+                         <div class="marathi-decision">
+                            <span class="marathi-decision-num">4</span>
+                            <div class="marathi-decision-content">
+                                <p>Brand as product. The maroon, cream, and sage palette, checkerboard wordmark, grocery-bag imagery, and warm copy (“What's in your kitchen?”, “Cooking up a healthy recipe...”) give a small app a distinct identity. Healthy eating doesn't have to feel clinical to be credible.</p>
                             </div>
                         </div>
                     </div>
@@ -224,34 +202,11 @@
                     </div>
 
                     <p class="marathi-lead">
-                        (The PRD is written pre/at-launch, so treat these as build-status milestones rather than live
-                        performance metrics &mdash; swap in real numbers once available.)
+                        Mah'eats is live and works end to end: a user can discover a Maharashtrian recipe, add it to their plan, shop from the auto-generated list, cook along with the method, and see their nutrition update — all without creating an account. As a solo build, it demonstrates the full arc I care about as a designer: finding a personal, underserved problem, defining a focused product, designing a coherent system, and shipping something real people can open and use.
                     </p>
 
-                    <div class="marathi-outcomes" style="margin-top: 24px;">
-                        <div class="marathi-outcome-item">
-                            <p class="marathi-outcome-num">10</p>
-                            <p class="marathi-outcome-label">restaurants curated and seeded across 3 cities</p>
-                        </div>
-                        <div class="marathi-outcome-item">
-                            <p class="marathi-outcome-num">40</p>
-                            <p class="marathi-outcome-label">recipes live, spanning 9 cuisines</p>
-                        </div>
-                        <div class="marathi-outcome-item">
-                            <p class="marathi-outcome-num">&#10003;</p>
-                            <p class="marathi-outcome-label">end-to-end order flow &mdash; browse &rarr; order &rarr; track &mdash; fully functional, including tipping and a digital receipt</p>
-                        </div>
-                        <div class="marathi-outcome-item">
-                            <p class="marathi-outcome-num">&#10003;</p>
-                            <p class="marathi-outcome-label">nutrition info live on every recipe and restaurant dish</p>
-                        </div>
-                    </div>
-
                     <p class="marathi-body" style="margin-top: 40px;">
-                        What&rsquo;s still open: nutrition-tracking UI exists but isn&rsquo;t wired to real
-                        order/recipe data yet, there&rsquo;s no real authentication (a per-device ID stands in), and
-                        the recipe library sits at 40 vs. a 50-recipe launch target, all flagged transparently in the
-                        PRD&rsquo;s own risk log rather than glossed over.
+                        If I were measuring the next phase, I'd track onboarding completion, how many discovered recipes get added to a plan, grocery-list check-off, cooked-logging rate, and weekly return — the signals that show whether the loop is becoming a habit, not just a first visit.
                     </p>
                 </section>
             </div>
